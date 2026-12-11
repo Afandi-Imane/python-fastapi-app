@@ -5,3 +5,6 @@ metadata:
 spec:
   to: {kind: Service, name: fastapi-service}
   port: {targetPort: 8000}
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
