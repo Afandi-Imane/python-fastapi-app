@@ -33,7 +33,3 @@ resource "kubernetes_config_map" "app_config" {
     ENVIRONMENT = "production"
   }
 }
-
-@app.get("/medicine")
-def medicine():
-    return [{"id": 1, "name": "Paracetamol"}]
